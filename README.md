@@ -88,3 +88,17 @@ Overview · Data · Series · Analyses (100 numbered analyses in eight sections)
 - Parent and child extracts overlap.
 - 50 MB/s is an illustrative rate, not a measurement.
 - The measurement is a snapshot at 2026-12-27 13:45 UTC.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+يقدّم السكربت التطبيق على منفذ محلي (بايثون 3، بلا أي اعتماد آخر) ويطبع الرابط في الطرفية؛ افتح `dist/index.html` في المتصفح.
+
+```bash
+bash run.sh
+```
+
+The script serves the app on a local port (python 3, nothing else to install) and prints the URL; open `dist/index.html` in the browser.

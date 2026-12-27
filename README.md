@@ -1,5 +1,8 @@
 # دليل تنزيل خرائط الشارع المفتوح — ٥٥٤ منطقة خلف صفحة واحدة، مقيسة · OpenStreetMap download guide — the 554 extracts behind one page, measured
 
+**أسئلة يجيبها:** أي المناطق تُحدَّث أكثر؟ وأين لا يوجد مستخرج أصلًا؟
+**Questions it answers:** Which regions refresh most often, and where does no extract exist at all?
+
 **الصف ٦٣ في قائمة المية صفحة دليل لا مجموعة بيانات. هذا المشروع يحوّل الدليل إلى تحليل مقيس لما يشير إليه: فهرس Geofabrik كاملاً، وكل منطقة فيه مقيسة بطلب HEAD للحجم ووقت البناء.**
 **Covers catalogue row 63** (OpenStreetMap Data Download Guide).
 

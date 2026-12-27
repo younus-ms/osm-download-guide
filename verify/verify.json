@@ -1,0 +1,116 @@
+{
+ "checked": 18,
+ "matched": 18,
+ "rows": [
+  [
+   "554 downloadable extracts",
+   "554",
+   "554",
+   true
+  ],
+  [
+   "guide page itself",
+   "18",
+   "18",
+   true
+  ],
+  [
+   "Nine roots",
+   "40.9%",
+   "40.9%",
+   true
+  ],
+  [
+   "ISO country code",
+   "34.3%",
+   "34.3%",
+   true
+  ],
+  [
+   "special regions and",
+   "7",
+   "7 + 15",
+   true
+  ],
+  [
+   "ten largest extracts hold",
+   "45.0%",
+   "45.0%",
+   true
+  ],
+  [
+   "more unequal than income",
+   "0.798",
+   "0.798",
+   true
+  ],
+  [
+   "are over 1 GB",
+   "38",
+   "38 / 19",
+   true
+  ],
+  [
+   "is split into",
+   "58",
+   "58",
+   true
+  ],
+  [
+   "African extracts against",
+   "57 vs 236",
+   "57 vs 236",
+   true
+  ],
+  [
+   "rebuilt in the last 24 hours",
+   "99.8%",
+   "99.8%",
+   true
+  ],
+  [
+   "download variants per extract comes out at",
+   "9.47",
+   "9.47",
+   true
+  ],
+  [
+   "GeoPackage",
+   "506",
+   "506 (91.3%)",
+   true
+  ],
+  [
+   "MBTiles",
+   "356",
+   "356 (64.3%)",
+   true
+  ],
+  [
+   "distinct ISO codes",
+   "190/",
+   "190/189",
+   true
+  ],
+  [
+   "50 GB budget buys",
+   "452 @ 50 GB",
+   "452 @ 50 GB",
+   true
+  ],
+  [
+   "at 50 MB/s takes",
+   "1.5",
+   "1.5 h",
+   true
+  ],
+  [
+   "Leaves hold",
+   "42.9%",
+   "42.9%",
+   true
+  ]
+ ],
+ "when": "2026-12-27",
+ "method": "verify/recompute.py reloads the index and the HEAD results with its own code and compares its figures with the rendered page"
+}

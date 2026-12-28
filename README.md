@@ -6,6 +6,8 @@
 **الصف ٦٣ في قائمة المية صفحة دليل لا مجموعة بيانات. هذا المشروع يحوّل الدليل إلى تحليل مقيس لما يشير إليه: فهرس Geofabrik كاملاً، وكل منطقة فيه مقيسة بطلب HEAD للحجم ووقت البناء.**
 **Covers catalogue row 63** (OpenStreetMap Data Download Guide).
 
+![الشاشة الرئيسية — Overview](screenshot-overview-ar.png)
+
 ## ما يحتويه المجلد
 
 | الملف | ما هو |
